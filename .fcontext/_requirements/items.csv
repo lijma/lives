@@ -1,0 +1,6 @@
+id,type,title,status,priority,parent,assignee,tags,created,updated,author,source,links
+STORY-001,story,初始化生活记录站点 (MkDocs),done,P2,,,,2026-02-28,2026-02-28,,,
+REQ-001,requirement,实现“宋代简约君子风”主题与排版,done,P2,,,,2026-02-28,2026-02-28,,,
+TASK-001,task,迁移blog中的诗词随想内容至本仓库,done,P2,,,,2026-02-28,2026-02-28,,,
+REQ-002,requirement,配置基于MkDocs的RSS订阅功能,done,P2,,,,2026-02-28,2026-02-28,,,
+REQ-003,requirement,设计并添加致GitHub的CTA流导机制,done,P2,,,,2026-02-28,2026-02-28,,,
