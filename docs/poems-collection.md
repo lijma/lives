@@ -1,25 +1,21 @@
 ---
-layout: default
 title: 风花雪月集
-parent: 随笔
-nav_order: 3
-permalink: /life/poems-collection/
+
 description: "那些年写过的诗词，记录生活中的点滴感悟"
 ---
 
 # 风花雪月集
-{: .fs-9 .no_toc }
+
 
 那些年写过的诗词
-{: .fs-6 .fw-300 }
+
 
 ---
 
-## 目录
-{: .no_toc .text-delta }
 
-1. TOC
-{:toc}
+
+
+
 
 ---
 
@@ -281,5 +277,5 @@ description: "那些年写过的诗词，记录生活中的点滴感悟"
 
 ---
 
-{: .fs-3 .text-grey-dk-000 }
+
 *该诗集结于 2021 年*

@@ -1,25 +1,21 @@
 ---
-layout: default
 title: 遇见敦煌
-parent: 随笔
-nav_order: 1
+
 description: "2020年初，一个人的丝绸之路之旅"
-permalink: /life/dunhuang/
 ---
 
 # 遇见敦煌
-{: .fs-9 .no_toc }
+
 
 2020年1月 · 一个人的丝绸之路
-{: .fs-6 .fw-300 }
+
 
 ---
 
-## 目录
-{: .no_toc .text-delta }
 
-1. TOC
-{:toc}
+
+
+
 
 ---
 

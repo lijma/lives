@@ -1,25 +1,21 @@
 ---
-layout: default
 title: 丝绸之路诗集
-parent: 随笔
-nav_order: 2
+
 description: "丝绸之路旅途中写下的诗词"
-permalink: /life/silk-road-poems/
 ---
 
 # 丝绸之路诗集
-{: .fs-9 .no_toc }
+
 
 旅途中的诗意记录
-{: .fs-6 .fw-300 }
+
 
 ---
 
-## 目录
-{: .no_toc .text-delta }
 
-1. TOC
-{:toc}
+
+
+
 
 ---
 
