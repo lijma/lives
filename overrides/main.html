@@ -2,9 +2,31 @@
 
 {% block content %}
   {{ super() }}
-  
+
   <div style="text-align: center; margin-top: 4rem; margin-bottom: 2rem;">
     <p style="color: #666; font-size: 0.9em;">- 记录点滴，不负光阴 -</p>
     <a href="https://github.com/lijma/lives" target="_blank" class="cta-github">在 GitHub 上关注我的项目</a>
+  </div>
+{% endblock %}
+
+{% block disqus %}
+  <div style="margin-top: 3rem; border-top: 1px solid #e0dcd4; padding-top: 2rem;">
+    <p style="color: #999; font-size: 0.85em; text-align: center; margin-bottom: 1.5rem; letter-spacing: 0.1em;">— 留下你的足迹 —</p>
+    <script src="https://giscus.app/client.js"
+            data-repo="lijma/lives"
+            data-repo-id="R_kgDORa-88A"
+            data-category="Q&A"
+            data-category-id="DIC_kwDORa-88M4C3ZP_"
+            data-mapping="pathname"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="bottom"
+            data-theme="preferred_color_scheme"
+            data-lang="zh-CN"
+            data-loading="lazy"
+            crossorigin="anonymous"
+            async>
+    </script>
   </div>
 {% endblock %}
