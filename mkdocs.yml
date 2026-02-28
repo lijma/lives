@@ -21,6 +21,9 @@ theme:
 extra_css:
   - stylesheets/song.css
 
+extra_javascript:
+  - javascripts/giscus.js
+
 plugins:
   - search
   - rss:

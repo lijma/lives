@@ -44,6 +44,12 @@ h1:after {
   margin-top: 0.5em;
 }
 
+/* Giscus comments iframe — match paper aesthetic */
+.giscus, .giscus-frame {
+  width: 100%;
+  margin-top: 1rem;
+}
+
 /* GitHub CTA Button styling to match the theme */
 .cta-github {
   display: inline-block;
